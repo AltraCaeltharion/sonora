@@ -20,6 +20,12 @@ apps/desktop/src-tauri/target/
 *.swp
 .DS_Store
 
+# Qt app build directory (if configured in-tree)
+/apps/desktop-qt/build/
+
 # Local data
 *.log
 .env
+
+# qmllint/qmlls
+.qmlls.ini
