@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#171b12" />
+      <stop offset="0.55" stop-color="#0a0d08" />
+      <stop offset="1" stop-color="#050705" />
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10" />
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bars" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bdf53a" />
+      <stop offset="1" stop-color="#3da60c" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d7fb6b" />
+      <stop offset="1" stop-color="#a4ea2c" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.35" stop-color="#9be82c" stop-opacity="0.20" />
+      <stop offset="1" stop-color="#9be82c" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="tile-clip">
+      <rect x="36" y="36" width="952" height="952" rx="232" />
+    </clipPath>
+  </defs>
+
+  <rect x="36" y="36" width="952" height="952" rx="232" fill="url(#tile)" />
+  <g clip-path="url(#tile-clip)">
+    <ellipse cx="330" cy="300" rx="330" ry="260" fill="url(#sheen)" />
+    <ellipse cx="512" cy="512" rx="430" ry="360" fill="url(#halo)" />
+  </g>
+  <rect x="36" y="36" width="952" height="952" rx="232" fill="none" stroke="#8fe32a" stroke-opacity="0.85" stroke-width="7" />
+
+  <g transform="translate(212 212) scale(9.375)" fill="url(#bars)">
+    <circle cx="5.2" cy="32" r="2.7" />
+    <rect x="11.8" y="24" width="5.6" height="16" rx="2.8" />
+    <rect x="21.2" y="17" width="5.6" height="30" rx="2.8" />
+    <rect x="30.6" y="10" width="5.6" height="44" rx="2.8" />
+    <rect x="40" y="17" width="5.6" height="30" rx="2.8" />
+    <rect x="49.4" y="24" width="5.6" height="16" rx="2.8" />
+    <circle cx="61.2" cy="32" r="2.7" />
+    <path d="M2 35.4C8.6 25.6 16.4 24.2 23.2 31.4c6.8 7.2 14.8 7.4 21.8 0 6.8-7.2 14.2-7 17 1.4" stroke="url(#wave)" stroke-width="3.4" stroke-linecap="round" fill="none" />
+  </g>
+</svg>

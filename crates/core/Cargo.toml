@@ -1,0 +1,10 @@
+[package]
+name = "sonora-core"
+description = "Shared data model for the Sonora audio engine and UI"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
