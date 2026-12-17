@@ -21,6 +21,10 @@ use sonora_core::{
 /// graph) is what makes stereo LV2 modules — compressor, limiter, reverb — fit
 /// in the middle of the chain.
 pub fn build_args(preset: &Preset) -> String {
+    build_args_with(preset, calf_available(), lsp_available())
+}
+
+fn build_args_with(preset: &Preset, calf: bool, lsp: bool) -> String {
     let mut graph = Graph::default();
 
     // Pre-amp: always present so the link chain is non-empty even when the user
@@ -57,9 +61,26 @@ pub fn build_args(preset: &Preset) -> String {
         });
     }
 
+    // Preset brick-wall limiter between the equalizer and user-added modules.
+    // Calf's Limiter is a stereo LV2 plugin; without the bundle the node is
+    // skipped and the rest of the chain still loads.
+    if limiter_is_active_with(preset, calf) {
+        // The preset exposes only threshold and release; keep Calf's default
+        // 5 ms look-ahead for the stereo limiter.
+        const LOOKAHEAD_MS: f32 = 5.0;
+        graph.stereo("limiter", |name| {
+            format!(
+                r#"{{ type = lv2 name = "{name}" plugin = "http://calf.sourceforge.net/plugins/Limiter" control = {{ "limit" = {:.6} "attack" = {:.2} "release" = {:.2} }} }}"#,
+                db_to_unit(preset.limiter.threshold_db, 0.0625, 1.0),
+                LOOKAHEAD_MS,
+                preset.limiter.release_ms.clamp(1.0, 1000.0)
+            )
+        });
+    }
+
     // User-added modules, in the order they were added.
     for extra in &preset.extras {
-        if !extra.enabled {
+        if !extra_is_active_with(extra, calf, lsp) {
             continue;
         }
         let base = format!("extra{}", extra.id);
@@ -83,9 +104,6 @@ pub fn build_args(preset: &Preset) -> String {
                 });
             }
             ExtraKind::NoiseGate => {
-                if !bundle_available("lsp-plugins.lv2") {
-                    continue;
-                }
                 let open = db_to_unit(extra.threshold_db, 0.000016, 1.0);
                 graph.mono_lv2(&base, "http://lsp-plug.in/plugins/lv2/gate_mono", |name| {
                     format!(
@@ -100,9 +118,6 @@ pub fn build_args(preset: &Preset) -> String {
                 format!(r#"{{ type = builtin name = "{name}" label = "dcblock" }}"#)
             }),
             ExtraKind::Compressor => {
-                if !calf_available() {
-                    continue;
-                }
                 graph.stereo(&base, |name| {
                     format!(
                         r#"{{ type = lv2 name = "{name}" plugin = "http://calf.sourceforge.net/plugins/Compressor" control = {{ "threshold" = {:.6} "ratio" = {:.3} "attack" = {:.2} "release" = {:.2} "mix" = 1.0 }} }}"#,
@@ -114,9 +129,6 @@ pub fn build_args(preset: &Preset) -> String {
                 });
             }
             ExtraKind::Limiter => {
-                if !calf_available() {
-                    continue;
-                }
                 graph.stereo(&base, |name| {
                     format!(
                         r#"{{ type = lv2 name = "{name}" plugin = "http://calf.sourceforge.net/plugins/Limiter" control = {{ "limit" = {:.6} "attack" = {:.2} "release" = {:.2} }} }}"#,
@@ -127,9 +139,6 @@ pub fn build_args(preset: &Preset) -> String {
                 });
             }
             ExtraKind::Reverb => {
-                if !calf_available() {
-                    continue;
-                }
                 graph.stereo(&base, |name| {
                     format!(
                         r#"{{ type = lv2 name = "{name}" plugin = "http://calf.sourceforge.net/plugins/Reverb" control = {{ "decay_time" = {:.3} "room_size" = {:.3} "amount" = {:.3} "dry" = {:.3} }} }}"#,
@@ -282,10 +291,47 @@ fn db_to_unit(db: f32, min: f32, max: f32) -> f32 {
     Preset::db_to_linear(db).clamp(min, max)
 }
 
+/// Whether the Calf LV2 Limiter plugin bundle is installed.
+pub fn limiter_available() -> bool {
+    calf_available()
+}
+
+/// Whether the preset limiter is inserted into the hosted graph: enabled in
+/// the preset and backed by the Calf LV2 Limiter plugin.
+pub fn limiter_is_active(preset: &Preset) -> bool {
+    limiter_is_active_with(preset, calf_available())
+}
+
+fn limiter_is_active_with(preset: &Preset, calf: bool) -> bool {
+    preset.limiter.enabled && calf
+}
+
+/// Whether an extra module actually runs in the hosted graph. Disabled
+/// modules, missing plugin bundles and unreadable impulse responses do not.
+pub fn extra_is_active(extra: &ExtraEffect) -> bool {
+    extra_is_active_with(extra, calf_available(), lsp_available())
+}
+
+fn extra_is_active_with(extra: &ExtraEffect, calf: bool, lsp: bool) -> bool {
+    if !extra.enabled {
+        return false;
+    }
+    match extra.kind {
+        ExtraKind::Gain | ExtraKind::DcBlock => true,
+        ExtraKind::Convolver => usable_ir(extra).is_some(),
+        ExtraKind::NoiseGate => lsp,
+        ExtraKind::Compressor | ExtraKind::Limiter | ExtraKind::Reverb => calf,
+    }
+}
+
 /// Whether the Calf LV2 bundle is installed. Without it the LV2 modules are
 /// skipped instead of making the whole graph fail to load.
 fn calf_available() -> bool {
     bundle_available("calf.lv2")
+}
+
+fn lsp_available() -> bool {
+    bundle_available("lsp-plugins.lv2")
 }
 
 fn bundle_available(bundle: &str) -> bool {
@@ -420,13 +466,14 @@ mod tests {
     #[test]
     fn gate_and_dc_block_use_their_own_port_names() {
         let mut preset = Preset::default();
+        preset.limiter.enabled = false;
         preset
             .extras
             .push(sonora_core::ExtraEffect::new(5, ExtraKind::NoiseGate));
         preset
             .extras
             .push(sonora_core::ExtraEffect::new(6, ExtraKind::DcBlock));
-        let args = build_args(&preset);
+        let args = build_args_with(&preset, true, true);
         assert!(args.contains("gate_mono"));
         assert!(args.contains(r#"label = "dcblock""#));
         assert!(args.contains(r#"{ output = "extra5_r:out" input = "extra6_r:In 1" }"#));
@@ -436,6 +483,7 @@ mod tests {
     #[test]
     fn lv2_modules_are_rendered_when_the_bundle_exists() {
         let mut preset = Preset::default();
+        preset.limiter.enabled = false;
         preset
             .extras
             .push(sonora_core::ExtraEffect::new(7, ExtraKind::Compressor));
@@ -457,11 +505,108 @@ mod tests {
     #[test]
     fn disabled_bands_are_dropped() {
         let mut preset = Preset::default();
+        preset.limiter.enabled = false;
         for band in &mut preset.bands {
             band.enabled = false;
         }
-        let args = build_args(&preset);
+        let args = build_args_with(&preset, true, true);
         assert!(!args.contains("bq_peaking"));
         assert!(args.contains(r#"{ output = "preamp_l:Out" input = "gain_l:In" }"#));
+    }
+
+    #[test]
+    fn preset_limiter_runs_between_equalizer_and_extras() {
+        let mut preset = Preset::default();
+        preset.limiter.threshold_db = -6.0;
+        preset.limiter.release_ms = 250.0;
+        preset
+            .extras
+            .push(sonora_core::ExtraEffect::new(1, ExtraKind::Gain));
+        let args = build_args_with(&preset, true, true);
+        let limit = db_to_unit(-6.0, 0.0625, 1.0);
+        assert!(args.contains(&format!(
+            r#"{{ type = lv2 name = "limiter" plugin = "http://calf.sourceforge.net/plugins/Limiter" control = {{ "limit" = {limit:.6} "attack" = 5.00 "release" = 250.00 }} }}"#
+        )));
+        assert!(args.contains(r#"{ output = "eq9_l:Out" input = "limiter:in_l" }"#));
+        assert!(args.contains(r#"{ output = "eq9_r:Out" input = "limiter:in_r" }"#));
+        assert!(args.contains(r#"{ output = "limiter:out_l" input = "extra1_l:In" }"#));
+        assert!(args.contains(r#"{ output = "extra1_r:Out" input = "gain_r:In" }"#));
+    }
+
+    #[test]
+    fn preset_limiter_controls_are_clamped() {
+        let mut preset = Preset::default();
+        preset.limiter.threshold_db = -120.0;
+        preset.limiter.release_ms = 0.1;
+        let low = build_args_with(&preset, true, false);
+        assert!(low.contains(r#""limit" = 0.062500 "attack" = 5.00 "release" = 1.00"#));
+
+        preset.limiter.threshold_db = 0.0;
+        preset.limiter.release_ms = 5000.0;
+        let high = build_args_with(&preset, true, false);
+        assert!(high.contains(r#""limit" = 1.000000 "attack" = 5.00 "release" = 1000.00"#));
+    }
+
+    #[test]
+    fn disabled_limiter_is_dropped() {
+        let mut preset = Preset::default();
+        preset.limiter.enabled = false;
+        let args = build_args_with(&preset, true, true);
+        assert!(!args.contains("plugins/Limiter"));
+        assert!(args.contains(r#"{ output = "eq9_l:Out" input = "gain_l:In" }"#));
+        assert!(!limiter_is_active(&preset));
+    }
+
+    #[test]
+    fn missing_calf_bundle_skips_limiter_and_calf_extras() {
+        let mut preset = Preset::default();
+        preset
+            .extras
+            .push(sonora_core::ExtraEffect::new(1, ExtraKind::Gain));
+        preset
+            .extras
+            .push(sonora_core::ExtraEffect::new(2, ExtraKind::Compressor));
+        preset
+            .extras
+            .push(sonora_core::ExtraEffect::new(3, ExtraKind::Limiter));
+        preset
+            .extras
+            .push(sonora_core::ExtraEffect::new(4, ExtraKind::Reverb));
+        let args = build_args_with(&preset, false, false);
+        assert!(!args.contains("plugins/Limiter"));
+        assert!(!args.contains("plugins/Compressor"));
+        assert!(!args.contains("plugins/Reverb"));
+        assert!(args.contains(r#"name = "extra1_l" label = "linear""#));
+        assert!(args.contains(r#"{ output = "eq9_l:Out" input = "extra1_l:In" }"#));
+        assert!(args.contains(r#"{ output = "extra1_l:Out" input = "gain_l:In" }"#));
+        assert!(!extra_is_active_with(
+            &sonora_core::ExtraEffect::new(1, ExtraKind::Compressor),
+            false,
+            false
+        ));
+    }
+
+    #[test]
+    fn disabled_and_incomplete_extras_are_not_active() {
+        let mut disabled = sonora_core::ExtraEffect::new(1, ExtraKind::Gain);
+        disabled.enabled = false;
+        assert!(!extra_is_active_with(&disabled, true, true));
+
+        let convolver = sonora_core::ExtraEffect::new(2, ExtraKind::Convolver);
+        assert!(!extra_is_active_with(&convolver, true, true));
+
+        let gate = sonora_core::ExtraEffect::new(3, ExtraKind::NoiseGate);
+        assert!(extra_is_active_with(&gate, false, true));
+        assert!(!extra_is_active_with(&gate, true, false));
+
+        assert!(limiter_is_active_with(&Preset::default(), true));
+        assert!(!limiter_is_active_with(&Preset::default(), false));
+
+        let mut with_ir = convolver.clone();
+        let kernel = std::env::temp_dir().join("sonora-extra-active-ir.wav");
+        std::fs::write(&kernel, b"RIFF").unwrap();
+        with_ir.ir = Some(kernel.to_string_lossy().into_owned());
+        assert!(extra_is_active_with(&with_ir, false, false));
+        let _ = std::fs::remove_file(kernel);
     }
 }

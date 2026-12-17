@@ -84,10 +84,10 @@ impl EqBand {
 
 /// Peak limiter settings.
 ///
-/// Hosting note: the `filter-chain` builds we target ship biquads, `mult` and
-/// `convolver` as builtins but no limiter, so the limiter is implemented in the
-/// engine's own DSP path (soundboard / preview bus) and is the first candidate
-/// for the LV2 host in `filter-chain` later on.
+/// Hosting note: inserted into the `filter-chain` between the equalizer and
+/// user-added modules when enabled and the Calf LV2 `Limiter` plugin is
+/// installed. `threshold_db` maps to the plugin's linear `limit` ceiling and
+/// `release_ms` to its release time; without Calf the node is skipped.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Limiter {
     pub enabled: bool,
