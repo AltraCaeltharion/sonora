@@ -1,10 +1,16 @@
 // Sonora — Qt 6 entry point.
 //
-// The window itself lives in QML; this file only creates the application and
-// loads the QML module that CXX-Qt registered (URI `io.sonora.qt`).
+// The window itself lives in QML; this file creates the application, installs
+// the Qt Quick Basic style (every control is styled by Sonora), registers the
+// C++ preferences singleton and loads the CXX-Qt module `io.sonora.qt`.
+
+#include "preferences.h"
 
 #include <QtGui/QGuiApplication>
+#include <QtGui/QIcon>
 #include <QtQml/QQmlApplicationEngine>
+#include <QtQml/qqml.h>
+#include <QtQuickControls2/QQuickStyle>
 
 int
 main(int argc, char* argv[])
@@ -14,6 +20,16 @@ main(int argc, char* argv[])
   QGuiApplication::setApplicationDisplayName(QStringLiteral("Sonora"));
   QGuiApplication::setOrganizationName(QStringLiteral("Sonora"));
   QGuiApplication::setApplicationVersion(QStringLiteral("0.1.0"));
+  QGuiApplication::setDesktopFileName(QStringLiteral("io.sonora.Sonora"));
+  QGuiApplication::setWindowIcon(QIcon(QStringLiteral(":/assets/sonora_logo.png")));
+
+  QQuickStyle::setStyle(QStringLiteral("Basic"));
+
+  // Presentation settings and the QTranslator. Registered before the engine so
+  // the saved language is already active when the first binding is evaluated.
+  Preferences preferences;
+  qmlRegisterSingletonInstance(
+    "io.sonora.core", 1, 0, "Preferences", &preferences);
 
   QQmlApplicationEngine engine;
 

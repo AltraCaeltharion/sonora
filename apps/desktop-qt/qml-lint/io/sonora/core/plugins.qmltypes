@@ -1,0 +1,39 @@
+import QtQuick.tooling 1.2
+
+// Lint-only description of the Preferences singleton registered from C++ in
+// cpp/preferences.h. Regenerate by hand if a Q_PROPERTY or signal changes.
+Module {
+    Component {
+        name: "Preferences"
+        prototype: "QObject"
+        exports: ["io.sonora.core/Preferences 1.0"]
+        isSingleton: true
+        Property { name: "language"; type: "QString"; read: "language"; write: "setLanguage"; notify: "languageChanged" }
+        Property { name: "accent"; type: "QString"; read: "accent"; write: "setAccent"; notify: "accentChanged" }
+        Property { name: "accentColor"; type: "QColor"; read: "accentColor"; notify: "accentChanged" }
+        Property { name: "reduceMotion"; type: "bool"; read: "reduceMotion"; write: "setReduceMotion"; notify: "reduceMotionChanged" }
+        Property { name: "theme"; type: "QString"; read: "theme"; write: "setTheme"; notify: "themeChanged" }
+        Property { name: "transparency"; type: "double"; read: "transparency"; write: "setTransparency"; notify: "transparencyChanged" }
+        Property { name: "startTab"; type: "QString"; read: "startTab"; write: "setStartTab"; notify: "startTabChanged" }
+        Property { name: "languages"; type: "QVariantList"; read: "languages" }
+        Property { name: "appVersion"; type: "QString"; read: "appVersion" }
+        Property { name: "platform"; type: "QString"; read: "platform" }
+        Property { name: "qtVersion"; type: "QString"; read: "qtVersion" }
+        Property { name: "osName"; type: "QString"; read: "osName" }
+        Property { name: "kernelVersion"; type: "QString"; read: "kernelVersion" }
+        Property { name: "desktopEnvironment"; type: "QString"; read: "desktopEnvironment" }
+        Signal { name: "languageChanged" }
+        Signal { name: "accentChanged" }
+        Signal { name: "reduceMotionChanged" }
+        Signal { name: "themeChanged" }
+        Signal { name: "transparencyChanged" }
+        Signal { name: "startTabChanged" }
+        Method { name: "setLanguage"; Parameter { name: "language"; type: "QString" } }
+        Method { name: "setAccent"; Parameter { name: "accent"; type: "QString" } }
+        Method { name: "setReduceMotion"; Parameter { name: "reduce"; type: "bool" } }
+        Method { name: "setTheme"; Parameter { name: "theme"; type: "QString" } }
+        Method { name: "setTransparency"; Parameter { name: "opacity"; type: "double" } }
+        Method { name: "setStartTab"; Parameter { name: "tab"; type: "QString" } }
+        Method { name: "reset" }
+    }
+}

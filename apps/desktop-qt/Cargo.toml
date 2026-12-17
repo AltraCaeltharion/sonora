@@ -13,6 +13,8 @@ crate-type = ["staticlib"]
 [dependencies]
 sonora-core = { workspace = true }
 sonora-engine = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
 cxx = "1.0"
 cxx-qt = "0.10"
 cxx-qt-lib = { version = "0.10", features = ["qt_qml"] }

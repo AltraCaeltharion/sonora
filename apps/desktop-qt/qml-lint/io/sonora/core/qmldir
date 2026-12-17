@@ -1,0 +1,3 @@
+module io.sonora.core
+typeinfo plugins.qmltypes
+depends QtQuick auto
