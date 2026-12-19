@@ -1,0 +1,161 @@
+{
+  "name": "All Kinds",
+  "preamp_db": -3.5,
+  "output_gain_db": 1.25,
+  "bands": [
+    {
+      "freq": 60.0,
+      "gain_db": 2.5,
+      "q": 0.7,
+      "kind": "low_shelf",
+      "enabled": true
+    },
+    {
+      "freq": 120.0,
+      "gain_db": -1.5,
+      "q": 1.4,
+      "kind": "peaking",
+      "enabled": true
+    },
+    {
+      "freq": 400.0,
+      "gain_db": 0.0,
+      "q": 2.0,
+      "kind": "peaking",
+      "enabled": false
+    },
+    {
+      "freq": 1000.0,
+      "gain_db": 3.0,
+      "q": 1.0,
+      "kind": "peaking",
+      "enabled": true
+    },
+    {
+      "freq": 6000.0,
+      "gain_db": 1.5,
+      "q": 0.9,
+      "kind": "high_shelf",
+      "enabled": true
+    },
+    {
+      "freq": 80.0,
+      "gain_db": 0.0,
+      "q": 0.707,
+      "kind": "high_pass",
+      "enabled": true
+    }
+  ],
+  "limiter": {
+    "enabled": true,
+    "threshold_db": -2.0,
+    "release_ms": 80.0
+  },
+  "extras": [
+    {
+      "id": 1,
+      "kind": "gain",
+      "enabled": true,
+      "gain_db": 0.0,
+      "ir": null,
+      "ir_norm": 1.0,
+      "threshold_db": 0.0,
+      "ratio": 1.0,
+      "attack_ms": 0.0,
+      "release_ms": 0.0,
+      "decay_s": 0.0,
+      "room_size": 0.0,
+      "mix": 0.0
+    },
+    {
+      "id": 2,
+      "kind": "convolver",
+      "enabled": true,
+      "gain_db": -1.0,
+      "ir": "/tmp/ir.wav",
+      "ir_norm": 0.5,
+      "threshold_db": 0.0,
+      "ratio": 1.0,
+      "attack_ms": 0.0,
+      "release_ms": 0.0,
+      "decay_s": 0.0,
+      "room_size": 0.0,
+      "mix": 0.0
+    },
+    {
+      "id": 3,
+      "kind": "compressor",
+      "enabled": false,
+      "gain_db": 0.0,
+      "ir": null,
+      "ir_norm": 1.0,
+      "threshold_db": -18.0,
+      "ratio": 3.0,
+      "attack_ms": 10.0,
+      "release_ms": 120.0,
+      "decay_s": 0.0,
+      "room_size": 0.0,
+      "mix": 0.0
+    },
+    {
+      "id": 4,
+      "kind": "limiter",
+      "enabled": true,
+      "gain_db": 0.0,
+      "ir": null,
+      "ir_norm": 1.0,
+      "threshold_db": -1.0,
+      "ratio": 1.0,
+      "attack_ms": 2.0,
+      "release_ms": 50.0,
+      "decay_s": 0.0,
+      "room_size": 0.0,
+      "mix": 0.0
+    },
+    {
+      "id": 5,
+      "kind": "reverb",
+      "enabled": true,
+      "gain_db": 0.0,
+      "ir": null,
+      "ir_norm": 1.0,
+      "threshold_db": 0.0,
+      "ratio": 1.0,
+      "attack_ms": 0.0,
+      "release_ms": 0.0,
+      "decay_s": 1.8,
+      "room_size": 1.5,
+      "mix": 0.25
+    },
+    {
+      "id": 6,
+      "kind": "noise_gate",
+      "enabled": true,
+      "gain_db": 0.0,
+      "ir": null,
+      "ir_norm": 1.0,
+      "threshold_db": -45.0,
+      "ratio": 1.0,
+      "attack_ms": 10.0,
+      "release_ms": 180.0,
+      "decay_s": 0.0,
+      "room_size": 0.0,
+      "mix": 0.0
+    },
+    {
+      "id": 7,
+      "kind": "dc_block",
+      "enabled": true,
+      "gain_db": 0.0,
+      "ir": null,
+      "ir_norm": 1.0,
+      "threshold_db": 0.0,
+      "ratio": 1.0,
+      "attack_ms": 0.0,
+      "release_ms": 0.0,
+      "decay_s": 0.0,
+      "room_size": 0.0,
+      "mix": 0.0
+    }
+  ]
+}

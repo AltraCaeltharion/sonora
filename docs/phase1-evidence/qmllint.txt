@@ -1,0 +1,1339 @@
+Warning: qml/Main.qml:5:1: Warnings occurred while importing module "io.sonora.core": [import]
+import io.sonora.core
+^^^^^^
+---
+Warning: 5:1: Failed to import io.sonora.core. Are your import paths set up properly? [import]
+---
+
+Warning: qml/Main.qml:19:14: Unqualified access [unqualified]
+    opacity: Preferences.transparency
+             ^^^^^^^^^^^
+Warning: qml/Main.qml:86:39: Unqualified access [unqualified]
+        return window.pageIds.indexOf(Preferences.startTab) !== -1
+                                      ^^^^^^^^^^^
+Warning: qml/Main.qml:87:19: Unqualified access [unqualified]
+                ? Preferences.startTab : "home";
+                  ^^^^^^^^^^^
+Warning: qml/Main.qml:109:21: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+            engine: engine
+                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:137:33: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                        engine: engine
+                                ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:150:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:155:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:159:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:163:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:167:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:172:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:177:37: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                            engine: engine
+                                    ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Main.qml:186:25: Id for object EngineController shadows property "engine". Rename one or the other. [id-shadows-member]
+                engine: engine
+                        ^^^^^^
+Warning: qml/Main.qml:100:13: Note: Id defined here [id-shadows-member]
+        id: engine
+            ^^^^^^
+Warning: qml/Sidebar.qml:74:54: Unqualified access [unqualified]
+                    readonly property bool selected: root.current === modelData.id
+                                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:76:28: Unqualified access [unqualified]
+                    width: nav.width
+                           ^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:147:35: Unqualified access [unqualified]
+                        onTapped: root.navigate(navItem.modelData.id)
+                                  ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:150:42: Unqualified access [unqualified]
+                    Keys.onSpacePressed: root.navigate(navItem.modelData.id)
+                                         ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:151:43: Unqualified access [unqualified]
+                    Keys.onReturnPressed: root.navigate(navItem.modelData.id)
+                                          ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:152:42: Unqualified access [unqualified]
+                    Keys.onEnterPressed: root.navigate(navItem.modelData.id)
+                                         ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:176:50: Unqualified access [unqualified]
+                readonly property bool selected: root.current === modelData.id
+                                                 ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:178:24: Unqualified access [unqualified]
+                width: nav.width
+                       ^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:231:31: Unqualified access [unqualified]
+                    onTapped: root.navigate(footItem.modelData.id)
+                              ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:234:38: Unqualified access [unqualified]
+                Keys.onSpacePressed: root.navigate(footItem.modelData.id)
+                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:235:39: Unqualified access [unqualified]
+                Keys.onReturnPressed: root.navigate(footItem.modelData.id)
+                                      ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/Sidebar.qml:278:31: Unqualified access [unqualified]
+                text: "Qt " + Preferences.qtVersion.split(".").slice(0, 2).join(".")
+                              ^^^^^^^^^^^
+Warning: qml/Sidebar.qml:292:29: Unqualified access [unqualified]
+                text: "v" + Preferences.appVersion
+                            ^^^^^^^^^^^
+Warning: qml/Theme.qml:: Type Theme not declared as singleton in qmldir but using pragma Singleton [import]
+Warning: qml/Theme.qml:16:43: Unqualified access [unqualified]
+    readonly property bool reducedMotion: Preferences.reduceMotion
+                                          ^^^^^^^^^^^
+Warning: qml/Theme.qml:17:39: Unqualified access [unqualified]
+    readonly property string themeId: Preferences.theme
+                                      ^^^^^^^^^^^
+Warning: qml/Theme.qml:36:37: Unqualified access [unqualified]
+    readonly property color accent: Preferences.accentColor
+                                    ^^^^^^^^^^^
+Warning: qml/Type.qml:: Type Type not declared as singleton in qmldir but using pragma Singleton [import]
+Warning: qml/Type.qml:10:53: Member "font" not found on type "QQmlApplication" [missing-property]
+    readonly property string family: Qt.application.font.family
+                                                    ^^^^
+Warning: qml/components/AppCombo.qml:57:16: Unqualified access [unqualified]
+        width: control.width - 8
+               ^^^^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/components/AppCombo.qml:60:22: Unqualified access [unqualified]
+        highlighted: control.highlightedIndex === index
+                     ^^^^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/components/HeaderBar.qml:20:30: Property "state" already exists in base type "QQuickItem", use a different name. [property-override]
+    readonly property string state: {
+                             ^^^^^
+Warning: qml/components/HeaderBar.qml:185:54: Member "length" not found on type "QString" [missing-property]
+                        text: root.engine.presetName.length > 0 ? root.engine.presetName : "—"
+                                                     ^^^^^^
+Warning: qml/components/HomeCard.qml:11:34: Cannot assign binding of type QColor to QString [incompatible-type]
+    property string accentColor: Theme.accent
+                                 ^^^^^^^^^^^^
+Warning: qml/components/HomeCard.qml:44:41: Member "r" not found on type "QString" [missing-property]
+        color: Qt.rgba(root.accentColor.r, root.accentColor.g, root.accentColor.b, 0.10)
+                                        ^
+Warning: qml/components/HomeCard.qml:44:61: Member "g" not found on type "QString" [missing-property]
+        color: Qt.rgba(root.accentColor.r, root.accentColor.g, root.accentColor.b, 0.10)
+                                                            ^
+Warning: qml/components/HomeCard.qml:44:81: Member "b" not found on type "QString" [missing-property]
+        color: Qt.rgba(root.accentColor.r, root.accentColor.g, root.accentColor.b, 0.10)
+                                                                                ^
+Warning: qml/components/Icon.qml:10:27: Unqualified access [unqualified]
+    property color color: Theme.text
+                          ^^^^^
+Warning: qml/components/Knob.qml:134:18: Id for object MouseArea shadows property "drag". Rename one or the other. [id-shadows-member]
+            if (!drag.pressed)
+                 ^^^^
+Warning: qml/components/Knob.qml:122:13: Note: Id defined here [id-shadows-member]
+        id: drag
+            ^^^^
+Warning: qml/components/PadTile.qml:17:12: Duplicated signal name "selected", "selected" is already a property. [duplicated-name]
+    signal selected()
+           ^^^^^^^^
+Warning: qml/components/StatusBar.qml:136:24: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+                width: 6
+                       ^
+Warning: qml/components/StatusBar.qml:137:25: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+                height: 6
+                        ^
+Warning: qml/components/StatusBar.qml:98:20: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+            width: 1
+                   ^
+Warning: qml/components/StatusBar.qml:99:21: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+            height: 24
+                    ^^
+Warning: qml/components/StatusBar.qml:64:20: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+            width: 1
+                   ^
+Warning: qml/components/StatusBar.qml:65:21: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+            height: 24
+                    ^^
+Warning: qml/components/StatusPill.qml:8:21: Property "state" already exists in base type "QQuickItem", use a different name. [property-override]
+    property string state: "offline" // live | rebooting | offline | connecting
+                    ^^^^^
+Warning: qml/pages/AboutPage.qml:5:1: Warnings occurred while importing module "io.sonora.core": [import]
+import io.sonora.core
+^^^^^^
+---
+Warning: 5:1: Failed to import io.sonora.core. Are your import paths set up properly? [import]
+---
+
+Info: qml/pages/AboutPage.qml:2:1: Unused import [unused-imports]
+import QtQuick.Controls.Basic
+^^^^^^
+Warning: qml/pages/AboutPage.qml:87:38: Unqualified access [unqualified]
+                        value: "v" + Preferences.appVersion
+                                     ^^^^^^^^^^^
+Warning: qml/pages/AboutPage.qml:99:32: Unqualified access [unqualified]
+                        value: Preferences.platform + " · " + Preferences.desktopEnvironment
+                               ^^^^^^^^^^^
+Warning: qml/pages/AboutPage.qml:99:63: Unqualified access [unqualified]
+                        value: Preferences.platform + " · " + Preferences.desktopEnvironment
+                                                              ^^^^^^^^^^^
+Warning: qml/pages/AboutPage.qml:104:32: Unqualified access [unqualified]
+                        value: Preferences.qtVersion
+                               ^^^^^^^^^^^
+Warning: qml/pages/AboutPage.qml:110:32: Unqualified access [unqualified]
+                        value: Preferences.osName
+                               ^^^^^^^^^^^
+Warning: qml/pages/AboutPage.qml:115:32: Unqualified access [unqualified]
+                        value: Preferences.kernelVersion
+                               ^^^^^^^^^^^
+Warning: qml/pages/DevicesPage.qml:307:48: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+                                        width: 7
+                                               ^
+Warning: qml/pages/DevicesPage.qml:308:49: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+                                        height: 7
+                                                ^
+Warning: qml/pages/DevicesPage.qml:153:48: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+                                        width: 7
+                                               ^
+Warning: qml/pages/DevicesPage.qml:154:49: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+                                        height: 7
+                                                ^
+Warning: qml/pages/DevicesPage.qml:136:90: Unqualified access [unqualified]
+                                readonly property bool active: (modelData.name === "" && page.micNode.length === 0)
+                                                                                         ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:137:86: Unqualified access [unqualified]
+                                                               || modelData.name === page.micNode
+                                                                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:139:40: Unqualified access [unqualified]
+                                width: sourceList.width
+                                       ^^^^^^^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:156:48: Unqualified access [unqualified]
+                                        color: active ? Theme.accent : Theme.textDim
+                                               ^^^^^^
+Info: active is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        color: <id>.active ? Theme.accent : Theme.textDim
+                                               ^^^^^
+Warning: qml/pages/DevicesPage.qml:165:51: Unqualified access [unqualified]
+                                            text: modelData.description
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.description
+                                                  ^^^^^
+Warning: qml/pages/DevicesPage.qml:174:51: Unqualified access [unqualified]
+                                            text: modelData.name.length > 0 ? modelData.name
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.name.length > 0 ? modelData.name
+                                                  ^^^^^
+Warning: qml/pages/DevicesPage.qml:174:79: Unqualified access [unqualified]
+                                            text: modelData.name.length > 0 ? modelData.name
+                                                                              ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: modelData.name.length > 0 ? <id>.modelData.name
+                                                                              ^^^^^
+Warning: qml/pages/DevicesPage.qml:184:47: Unqualified access [unqualified]
+                                        text: active ? qsTranslate("Sonora", "Selected") : ""
+                                              ^^^^^^
+Info: active is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: <id>.active ? qsTranslate("Sonora", "Selected") : ""
+                                              ^^^^^
+Warning: qml/pages/DevicesPage.qml:192:56: Unqualified access [unqualified]
+                                TapHandler { onTapped: page.engine.selectMicSource(modelData.name) }
+                                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:192:84: Unqualified access [unqualified]
+                                TapHandler { onTapped: page.engine.selectMicSource(modelData.name) }
+                                                                                   ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                TapHandler { onTapped: page.engine.selectMicSource(<id>.modelData.name) }
+                                                                                   ^^^^^
+Warning: qml/pages/DevicesPage.qml:256:44: Unqualified access [unqualified]
+                                    color: page.monitorModeId() === modelData.id ? Theme.accentSoft
+                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:259:51: Unqualified access [unqualified]
+                                    border.color: page.monitorModeId() === modelData.id ? Theme.accentLine
+                                                  ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:264:47: Unqualified access [unqualified]
+                                        text: modelData.label
+                                              ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: <id>.modelData.label
+                                              ^^^^^
+Warning: qml/pages/DevicesPage.qml:265:48: Unqualified access [unqualified]
+                                        color: page.monitorModeId() === modelData.id ? Theme.accent : Theme.textMuted
+                                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:265:73: Unqualified access [unqualified]
+                                        color: page.monitorModeId() === modelData.id ? Theme.accent : Theme.textMuted
+                                                                        ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        color: page.monitorModeId() === <id>.modelData.id ? Theme.accent : Theme.textMuted
+                                                                        ^^^^^
+Warning: qml/pages/DevicesPage.qml:271:60: Unqualified access [unqualified]
+                                    TapHandler { onTapped: page.engine.updateMonitor(modelData.id) }
+                                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:271:86: Unqualified access [unqualified]
+                                    TapHandler { onTapped: page.engine.updateMonitor(modelData.id) }
+                                                                                     ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    TapHandler { onTapped: page.engine.updateMonitor(<id>.modelData.id) }
+                                                                                     ^^^^^
+Warning: qml/pages/DevicesPage.qml:290:70: Unqualified access [unqualified]
+                                                                && (!page.monitor.device || page.monitor.device.length === 0))
+                                                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:290:93: Unqualified access [unqualified]
+                                                                && (!page.monitor.device || page.monitor.device.length === 0))
+                                                                                            ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:291:86: Unqualified access [unqualified]
+                                                               || modelData.name === page.monitor.device
+                                                                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:293:40: Unqualified access [unqualified]
+                                width: sinkList.width
+                                       ^^^^^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:310:48: Unqualified access [unqualified]
+                                        color: active ? Theme.accent : Theme.textDim
+                                               ^^^^^^
+Info: active is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        color: <id>.active ? Theme.accent : Theme.textDim
+                                               ^^^^^
+Warning: qml/pages/DevicesPage.qml:319:51: Unqualified access [unqualified]
+                                            text: modelData.description
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.description
+                                                  ^^^^^
+Warning: qml/pages/DevicesPage.qml:328:51: Unqualified access [unqualified]
+                                            text: modelData.name.length > 0 ? modelData.name
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.name.length > 0 ? modelData.name
+                                                  ^^^^^
+Warning: qml/pages/DevicesPage.qml:328:79: Unqualified access [unqualified]
+                                            text: modelData.name.length > 0 ? modelData.name
+                                                                              ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: modelData.name.length > 0 ? <id>.modelData.name
+                                                                              ^^^^^
+Warning: qml/pages/DevicesPage.qml:338:47: Unqualified access [unqualified]
+                                        text: active ? qsTranslate("Sonora", "Selected") : ""
+                                              ^^^^^^
+Info: active is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: <id>.active ? qsTranslate("Sonora", "Selected") : ""
+                                              ^^^^^
+Warning: qml/pages/DevicesPage.qml:346:56: Unqualified access [unqualified]
+                                TapHandler { onTapped: page.engine.selectMonitorDevice(modelData.name) }
+                                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:346:88: Unqualified access [unqualified]
+                                TapHandler { onTapped: page.engine.selectMonitorDevice(modelData.name) }
+                                                                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                TapHandler { onTapped: page.engine.selectMonitorDevice(<id>.modelData.name) }
+                                                                                       ^^^^^
+Warning: qml/pages/DevicesPage.qml:399:36: Unqualified access [unqualified]
+                            width: streamView.width
+                                   ^^^^^^^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:404:39: Unqualified access [unqualified]
+                                name: modelData.playback ? "volume" : "mic"
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                name: <id>.modelData.playback ? "volume" : "mic"
+                                      ^^^^^
+Warning: qml/pages/DevicesPage.qml:407:42: Unqualified access [unqualified]
+                                opacity: modelData.muted ? 0.4 : 1
+                                         ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                opacity: <id>.modelData.muted ? 0.4 : 1
+                                         ^^^^^
+Warning: qml/pages/DevicesPage.qml:412:39: Unqualified access [unqualified]
+                                text: modelData.app || modelData.name
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: <id>.modelData.app || modelData.name
+                                      ^^^^^
+Warning: qml/pages/DevicesPage.qml:412:56: Unqualified access [unqualified]
+                                text: modelData.app || modelData.name
+                                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: modelData.app || <id>.modelData.name
+                                                       ^^^^^
+Warning: qml/pages/DevicesPage.qml:421:39: Unqualified access [unqualified]
+                                text: modelData.title || modelData.name
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: <id>.modelData.title || modelData.name
+                                      ^^^^^
+Warning: qml/pages/DevicesPage.qml:421:58: Unqualified access [unqualified]
+                                text: modelData.title || modelData.name
+                                                         ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: modelData.title || <id>.modelData.name
+                                                         ^^^^^
+Warning: qml/pages/DevicesPage.qml:434:40: Unqualified access [unqualified]
+                                value: modelData.volume
+                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                value: <id>.modelData.volume
+                                       ^^^^^
+Warning: qml/pages/DevicesPage.qml:435:42: Unqualified access [unqualified]
+                                onMoved: page.engine.updateStreamVolume(modelData.id, value)
+                                         ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:435:73: Unqualified access [unqualified]
+                                onMoved: page.engine.updateStreamVolume(modelData.id, value)
+                                                                        ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                onMoved: page.engine.updateStreamVolume(<id>.modelData.id, value)
+                                                                        ^^^^^
+Warning: qml/pages/DevicesPage.qml:441:50: Unqualified access [unqualified]
+                                text: Math.round(modelData.volume * 100) + "%"
+                                                 ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: Math.round(<id>.modelData.volume * 100) + "%"
+                                                 ^^^^^
+Warning: qml/pages/DevicesPage.qml:448:42: Unqualified access [unqualified]
+                                variant: modelData.muted ? "primary" : "ghost"
+                                         ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                variant: <id>.modelData.muted ? "primary" : "ghost"
+                                         ^^^^^
+Warning: qml/pages/DevicesPage.qml:454:44: Unqualified access [unqualified]
+                                onClicked: page.engine.updateStreamMute(modelData.id, !modelData.muted)
+                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/DevicesPage.qml:454:73: Unqualified access [unqualified]
+                                onClicked: page.engine.updateStreamMute(modelData.id, !modelData.muted)
+                                                                        ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                onClicked: page.engine.updateStreamMute(<id>.modelData.id, !modelData.muted)
+                                                                        ^^^^^
+Warning: qml/pages/DevicesPage.qml:454:88: Unqualified access [unqualified]
+                                onClicked: page.engine.updateStreamMute(modelData.id, !modelData.muted)
+                                                                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                onClicked: page.engine.updateStreamMute(modelData.id, !<id>.modelData.muted)
+                                                                                       ^^^^^
+Warning: qml/pages/EffectsPage.qml:314:36: Unqualified access [unqualified]
+                            color: page.tab === tabItem.modelData.id ? Theme.accentSoft
+                                   ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:325:38: Unqualified access [unqualified]
+                            visible: page.tab === tabItem.modelData.id
+                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:338:40: Unqualified access [unqualified]
+                                color: page.tab === tabItem.modelData.id ? Theme.accent : Theme.textMuted
+                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:344:40: Unqualified access [unqualified]
+                                color: page.tab === tabItem.modelData.id ? Theme.text : Theme.textMuted
+                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:347:46: Unqualified access [unqualified]
+                                font.weight: page.tab === tabItem.modelData.id ? Type.weightSemiBold
+                                             ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:353:48: Unqualified access [unqualified]
+                        TapHandler { onTapped: page.tab = tabItem.modelData.id }
+                                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:462:43: Unqualified access [unqualified]
+                                    icon: page.extraIcon(modelData.kind)
+                                          ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:463:44: Unqualified access [unqualified]
+                                    title: page.extraTitle(modelData.kind)
+                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:467:47: Unqualified access [unqualified]
+                                    selected: page.selectedModule === String(modelData.id)
+                                              ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:469:56: Unqualified access [unqualified]
+                                    onToggleRequested: page.engine.updateExtra(modelData.id, !modelData.enabled)
+                                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:470:59: Unqualified access [unqualified]
+                                    onConfigureRequested: page.selectedModule = String(modelData.id)
+                                                          ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:471:56: Unqualified access [unqualified]
+                                    onRemoveRequested: page.engine.removeExtra(modelData.id)
+                                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:898:36: Unqualified access [unqualified]
+                            width: streamList.width
+                                   ^^^^^^^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:912:43: Unqualified access [unqualified]
+                                    name: modelData.playback ? "volume" : "mic"
+                                          ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    name: <id>.modelData.playback ? "volume" : "mic"
+                                          ^^^^^
+Warning: qml/pages/EffectsPage.qml:923:47: Unqualified access [unqualified]
+                                        text: modelData.app || modelData.name
+                                              ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: <id>.modelData.app || modelData.name
+                                              ^^^^^
+Warning: qml/pages/EffectsPage.qml:923:64: Unqualified access [unqualified]
+                                        text: modelData.app || modelData.name
+                                                               ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: modelData.app || <id>.modelData.name
+                                                               ^^^^^
+Warning: qml/pages/EffectsPage.qml:932:47: Unqualified access [unqualified]
+                                        text: modelData.title || modelData.name
+                                              ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: <id>.modelData.title || modelData.name
+                                              ^^^^^
+Warning: qml/pages/EffectsPage.qml:932:66: Unqualified access [unqualified]
+                                        text: modelData.title || modelData.name
+                                                                 ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        text: modelData.title || <id>.modelData.name
+                                                                 ^^^^^
+Warning: qml/pages/EffectsPage.qml:948:44: Unqualified access [unqualified]
+                                    value: modelData.volume
+                                           ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    value: <id>.modelData.volume
+                                           ^^^^^
+Warning: qml/pages/EffectsPage.qml:949:46: Unqualified access [unqualified]
+                                    onMoved: page.engine.updateStreamVolume(modelData.id, value)
+                                             ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:949:77: Unqualified access [unqualified]
+                                    onMoved: page.engine.updateStreamVolume(modelData.id, value)
+                                                                            ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    onMoved: page.engine.updateStreamVolume(<id>.modelData.id, value)
+                                                                            ^^^^^
+Warning: qml/pages/EffectsPage.qml:953:46: Unqualified access [unqualified]
+                                    variant: modelData.muted ? "primary" : "ghost"
+                                             ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    variant: <id>.modelData.muted ? "primary" : "ghost"
+                                             ^^^^^
+Warning: qml/pages/EffectsPage.qml:959:48: Unqualified access [unqualified]
+                                    onClicked: page.engine.updateStreamMute(modelData.id, !modelData.muted)
+                                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/EffectsPage.qml:959:77: Unqualified access [unqualified]
+                                    onClicked: page.engine.updateStreamMute(modelData.id, !modelData.muted)
+                                                                            ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    onClicked: page.engine.updateStreamMute(<id>.modelData.id, !modelData.muted)
+                                                                            ^^^^^
+Warning: qml/pages/EffectsPage.qml:959:92: Unqualified access [unqualified]
+                                    onClicked: page.engine.updateStreamMute(modelData.id, !modelData.muted)
+                                                                                           ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    onClicked: page.engine.updateStreamMute(modelData.id, !<id>.modelData.muted)
+                                                                                           ^^^^^
+Info: qml/pages/HelpPage.qml:2:1: Unused import [unused-imports]
+import QtQuick.Controls.Basic
+^^^^^^
+Warning: qml/pages/HelpPage.qml:112:39: Unqualified access [unqualified]
+                                name: modelData.icon
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                name: <id>.modelData.icon
+                                      ^^^^^
+Warning: qml/pages/HelpPage.qml:123:39: Unqualified access [unqualified]
+                                text: modelData.title
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: <id>.modelData.title
+                                      ^^^^^
+Warning: qml/pages/HelpPage.qml:132:39: Unqualified access [unqualified]
+                                text: modelData.body
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: <id>.modelData.body
+                                      ^^^^^
+Warning: qml/pages/HomePage.qml:418:63: Unqualified access [unqualified]
+                                        width: parent.width / page.barCount
+                                                              ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/HomePage.qml:419:49: Unqualified access [unqualified]
+                                        height: page.barHeight(page.levels[index],
+                                                ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/HomePage.qml:419:64: Unqualified access [unqualified]
+                                        height: page.barHeight(page.levels[index],
+                                                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/HomePage.qml:424:73: Unqualified access [unqualified]
+                                        opacity: 0.55 + 0.45 * (index / page.barCount)
+                                                                        ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/HomePage.qml:596:36: Unqualified access [unqualified]
+                            value: Preferences.desktopEnvironment
+                                   ^^^^^^^^^^^
+Warning: qml/pages/HomePage.qml:601:36: Unqualified access [unqualified]
+                            value: Preferences.osName
+                                   ^^^^^^^^^^^
+Warning: qml/pages/HomePage.qml:606:36: Unqualified access [unqualified]
+                            value: Preferences.kernelVersion
+                                   ^^^^^^^^^^^
+Warning: qml/pages/HomePage.qml:612:42: Unqualified access [unqualified]
+                            value: "v" + Preferences.appVersion
+                                         ^^^^^^^^^^^
+Info: qml/pages/SettingsPage.qml:2:1: Unused import [unused-imports]
+import QtQuick.Controls.Basic
+^^^^^^
+Warning: qml/pages/SettingsPage.qml:595:48: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+                                        width: 44
+                                               ^^
+Warning: qml/pages/SettingsPage.qml:596:49: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+                                        height: 44
+                                                ^^
+Warning: qml/pages/SettingsPage.qml:191:32: Detected width on an item that is managed by a layout. This is undefined behavior; use implicitWidth or Layout.preferredWidth instead. [Quick.layout-positioning]
+                        width: 6
+                               ^
+Warning: qml/pages/SettingsPage.qml:192:33: Detected height on an item that is managed by a layout. This is undefined behavior; use implictHeight or Layout.preferredHeight instead. [Quick.layout-positioning]
+                        height: 6
+                                ^
+Warning: qml/pages/SettingsPage.qml:26:29: Unqualified access [unqualified]
+        for (let i = 0; i < Preferences.languages.length; i++)
+                            ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:27:22: Unqualified access [unqualified]
+            out.push(Preferences.languages[i].label);
+                     ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:102:32: Unqualified access [unqualified]
+                        color: page.category === modelData.id ? Theme.accentSoft
+                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:105:39: Unqualified access [unqualified]
+                        border.color: page.category === modelData.id ? Theme.accentLine
+                                      ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:115:38: Unqualified access [unqualified]
+                            visible: page.category === modelData.id
+                                     ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:115:56: Unqualified access [unqualified]
+                            visible: page.category === modelData.id
+                                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning.
+
+Suggested change:
+                            visible: page.category === categoryRow.modelData.id
+                                                       ^^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:128:40: Unqualified access [unqualified]
+                                color: page.category === modelData.id ? Theme.accentSoft
+                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:128:58: Unqualified access [unqualified]
+                                color: page.category === modelData.id ? Theme.accentSoft
+                                                         ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning.
+
+Suggested change:
+                                color: page.category === categoryRow.modelData.id ? Theme.accentSoft
+                                                         ^^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:135:44: Unqualified access [unqualified]
+                                    color: page.category === categoryRow.modelData.id ? Theme.accent
+                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:172:48: Unqualified access [unqualified]
+                        TapHandler { onTapped: page.category = categoryRow.modelData.id }
+                                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:265:44: Unqualified access [unqualified]
+                                    color: page.appearanceTab === modelData.id ? Theme.accentSoft
+                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:268:51: Unqualified access [unqualified]
+                                    border.color: page.appearanceTab === modelData.id ? Theme.accentLine : "transparent"
+                                                  ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:278:51: Unqualified access [unqualified]
+                                            name: modelData.icon
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            name: <id>.modelData.icon
+                                                  ^^^^^
+Warning: qml/pages/SettingsPage.qml:280:52: Unqualified access [unqualified]
+                                            color: page.appearanceTab === modelData.id ? Theme.accent : Theme.textMuted
+                                                   ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:280:75: Unqualified access [unqualified]
+                                            color: page.appearanceTab === modelData.id ? Theme.accent : Theme.textMuted
+                                                                          ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            color: page.appearanceTab === <id>.modelData.id ? Theme.accent : Theme.textMuted
+                                                                          ^^^^^
+Warning: qml/pages/SettingsPage.qml:285:51: Unqualified access [unqualified]
+                                            text: modelData.label
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.label
+                                                  ^^^^^
+Warning: qml/pages/SettingsPage.qml:286:52: Unqualified access [unqualified]
+                                            color: page.appearanceTab === modelData.id ? Theme.text : Theme.textMuted
+                                                   ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:286:75: Unqualified access [unqualified]
+                                            color: page.appearanceTab === modelData.id ? Theme.text : Theme.textMuted
+                                                                          ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            color: page.appearanceTab === <id>.modelData.id ? Theme.text : Theme.textMuted
+                                                                          ^^^^^
+Warning: qml/pages/SettingsPage.qml:293:60: Unqualified access [unqualified]
+                                    TapHandler { onTapped: page.appearanceTab = modelData.id }
+                                                           ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SettingsPage.qml:293:81: Unqualified access [unqualified]
+                                    TapHandler { onTapped: page.appearanceTab = modelData.id }
+                                                                                ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                    TapHandler { onTapped: page.appearanceTab = <id>.modelData.id }
+                                                                                ^^^^^
+Warning: qml/pages/SettingsPage.qml:347:55: Unqualified access [unqualified]
+                                        border.width: Preferences.theme === modelData.id ? 2 : 1
+                                                      ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:348:55: Unqualified access [unqualified]
+                                        border.color: Preferences.theme === modelData.id ? Theme.accent : Theme.border
+                                                      ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:369:54: Unqualified access [unqualified]
+                                            visible: Preferences.theme === themeCard.modelData.id
+                                                     ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:410:64: Unqualified access [unqualified]
+                                        TapHandler { onTapped: Preferences.theme = themeCard.modelData.id }
+                                                               ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:454:44: Unqualified access [unqualified]
+                                    value: Preferences.transparency
+                                           ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:455:46: Unqualified access [unqualified]
+                                    onMoved: Preferences.transparency = value
+                                             ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:525:47: Unqualified access [unqualified]
+                                    checked: !Preferences.reduceMotion
+                                              ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:526:48: Unqualified access [unqualified]
+                                    onToggled: Preferences.reduceMotion = !checked
+                                               ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:564:55: Unqualified access [unqualified]
+                                        border.width: Preferences.accent === modelData.id ? 3 : 1
+                                                      ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:565:55: Unqualified access [unqualified]
+                                        border.color: Preferences.accent === modelData.id ? Theme.text : Theme.border
+                                                      ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:572:54: Unqualified access [unqualified]
+                                            visible: Preferences.accent === modelData.id
+                                                     ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:572:77: Unqualified access [unqualified]
+                                            visible: Preferences.accent === modelData.id
+                                                                            ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            visible: Preferences.accent === <id>.modelData.id
+                                                                            ^^^^^
+Warning: qml/pages/SettingsPage.qml:576:64: Unqualified access [unqualified]
+                                        TapHandler { onTapped: Preferences.accent = modelData.id }
+                                                               ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:576:85: Unqualified access [unqualified]
+                                        TapHandler { onTapped: Preferences.accent = modelData.id }
+                                                                                    ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                        TapHandler { onTapped: Preferences.accent = <id>.modelData.id }
+                                                                                    ^^^^^
+Warning: qml/pages/SettingsPage.qml:682:86: Unqualified access [unqualified]
+                                    currentIndex: Math.max(0, page.startTabs.indexOf(Preferences.startTab))
+                                                                                     ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:683:50: Unqualified access [unqualified]
+                                    onActivated: Preferences.startTab = page.startTabs[currentIndex]
+                                                 ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:713:46: Unqualified access [unqualified]
+                                    checked: Preferences.reduceMotion
+                                             ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:714:48: Unqualified access [unqualified]
+                                    onToggled: Preferences.reduceMotion = checked
+                                               ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:769:80: Unqualified access [unqualified]
+                            currentIndex: Math.max(0, page.languageIds.indexOf(Preferences.language))
+                                                                               ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:777:42: Unqualified access [unqualified]
+                            onActivated: Preferences.language = page.languageIds[currentIndex]
+                                         ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:770:104: Unqualified access [unqualified]
+                            Component.onCompleted: currentIndex = Math.max(0, page.languageIds.indexOf(Preferences.language))
+                                                                                                       ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:772:41: Unqualified access [unqualified]
+                                target: Preferences
+                                        ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:793:97: Unqualified access [unqualified]
+                                value: page.languageLabels[Math.max(0, page.languageIds.indexOf(Preferences.language))]
+                                                                                                ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:799:44: Unqualified access [unqualified]
+                                onClicked: Preferences.reset()
+                                           ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:1082:51: Unqualified access [unqualified]
+                                            text: modelData.name
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.name
+                                                  ^^^^^
+Warning: qml/pages/SettingsPage.qml:1090:51: Unqualified access [unqualified]
+                                            text: modelData.hotkey || qsTranslate("Sonora", "Unassigned")
+                                                  ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            text: <id>.modelData.hotkey || qsTranslate("Sonora", "Unassigned")
+                                                  ^^^^^
+Warning: qml/pages/SettingsPage.qml:1091:52: Unqualified access [unqualified]
+                                            color: modelData.hotkey ? Theme.accent : Theme.textDim
+                                                   ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                            color: <id>.modelData.hotkey ? Theme.accent : Theme.textDim
+                                                   ^^^^^
+Warning: qml/pages/SettingsPage.qml:1148:59: Member "length" not found on type "QString" [missing-property]
+                            value: page.engine.lastAction.length > 0 ? page.engine.lastAction : "—"
+                                                          ^^^^^^
+Warning: qml/pages/SettingsPage.qml:1177:57: Member "length" not found on type "QString" [missing-property]
+                                text: page.engine.error.length > 0 ? page.engine.error
+                                                        ^^^^^^
+Warning: qml/pages/SettingsPage.qml:1179:58: Member "length" not found on type "QString" [missing-property]
+                                color: page.engine.error.length > 0 ? Theme.danger : Theme.textDim
+                                                         ^^^^^^
+Warning: qml/pages/SettingsPage.qml:1195:36: Unqualified access [unqualified]
+                            value: Preferences.platform + " · " + Preferences.desktopEnvironment
+                                   ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:1195:67: Unqualified access [unqualified]
+                            value: Preferences.platform + " · " + Preferences.desktopEnvironment
+                                                                  ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:1201:36: Unqualified access [unqualified]
+                            value: Preferences.qtVersion
+                                   ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:1208:42: Unqualified access [unqualified]
+                            value: "v" + Preferences.appVersion
+                                         ^^^^^^^^^^^
+Warning: qml/pages/SettingsPage.qml:1221:44: Unqualified access [unqualified]
+                                onClicked: Preferences.reset()
+                                           ^^^^^^^^^^^
+Warning: qml/pages/SoundboardPage.qml:143:32: Unqualified access [unqualified]
+                        color: page.filter === modelData.id ? Theme.accentSoft
+                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:146:39: Unqualified access [unqualified]
+                        border.color: page.filter === modelData.id ? Theme.accentLine
+                                      ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:157:39: Unqualified access [unqualified]
+                                name: modelData.icon
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                name: <id>.modelData.icon
+                                      ^^^^^
+Warning: qml/pages/SoundboardPage.qml:159:40: Unqualified access [unqualified]
+                                color: page.filter === modelData.id ? Theme.accent : Theme.textMuted
+                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:159:56: Unqualified access [unqualified]
+                                color: page.filter === modelData.id ? Theme.accent : Theme.textMuted
+                                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                color: page.filter === <id>.modelData.id ? Theme.accent : Theme.textMuted
+                                                       ^^^^^
+Warning: qml/pages/SoundboardPage.qml:164:39: Unqualified access [unqualified]
+                                text: modelData.label
+                                      ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                text: <id>.modelData.label
+                                      ^^^^^
+Warning: qml/pages/SoundboardPage.qml:165:40: Unqualified access [unqualified]
+                                color: page.filter === modelData.id ? Theme.text : Theme.textMuted
+                                       ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:165:56: Unqualified access [unqualified]
+                                color: page.filter === modelData.id ? Theme.text : Theme.textMuted
+                                                       ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                color: page.filter === <id>.modelData.id ? Theme.text : Theme.textMuted
+                                                       ^^^^^
+Warning: qml/pages/SoundboardPage.qml:168:46: Unqualified access [unqualified]
+                                font.weight: page.filter === modelData.id ? Type.weightSemiBold
+                                             ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:168:62: Unqualified access [unqualified]
+                                font.weight: page.filter === modelData.id ? Type.weightSemiBold
+                                                             ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                                font.weight: page.filter === <id>.modelData.id ? Type.weightSemiBold
+                                                             ^^^^^
+Warning: qml/pages/SoundboardPage.qml:174:48: Unqualified access [unqualified]
+                        TapHandler { onTapped: page.filter = modelData.id }
+                                               ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:174:62: Unqualified access [unqualified]
+                        TapHandler { onTapped: page.filter = modelData.id }
+                                                             ^^^^^^^^^
+Info: modelData is a member of a parent element.
+      You can qualify the access with its id to avoid this warning (You first have to give the element an id).
+
+Suggested change:
+                        TapHandler { onTapped: page.filter = <id>.modelData.id }
+                                                             ^^^^^
+Warning: qml/pages/SoundboardPage.qml:235:37: Unqualified access [unqualified]
+                            width: (grid.width - (grid.columns - 1) * grid.spacing) / grid.columns
+                                    ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:235:51: Unqualified access [unqualified]
+                            width: (grid.width - (grid.columns - 1) * grid.spacing) / grid.columns
+                                                  ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:235:71: Unqualified access [unqualified]
+                            width: (grid.width - (grid.columns - 1) * grid.spacing) / grid.columns
+                                                                      ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:235:87: Unqualified access [unqualified]
+                            width: (grid.width - (grid.columns - 1) * grid.spacing) / grid.columns
+                                                                                      ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:240:39: Unqualified access [unqualified]
+                            selected: page.selectedId === modelData.id
+                                      ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:241:41: Unqualified access [unqualified]
+                            onSelected: page.selectPad(modelData)
+                                        ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick
+Warning: qml/pages/SoundboardPage.qml:242:42: Unqualified access [unqualified]
+                            onActivated: page.openPad(modelData.id)
+                                         ^^^^
+Info: Set "pragma ComponentBehavior: Bound" in order to use IDs from outer components in nested components.
+Suggested change:
+pragma ComponentBehavior: Bound
+import QtQuick

@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/core", "crates/engine", "apps/desktop/src-tauri", "apps/desktop-qt"]
+members = ["crates/core", "crates/engine", "crates/store", "crates/app", "apps/desktop/src-tauri", "apps/desktop-qt"]
 
 [workspace.package]
 version = "0.1.0"
@@ -22,6 +22,7 @@ libc = "0.2"
 symphonia = { version = "0.5", features = ["mp3", "aac", "isomp4", "flac", "ogg", "vorbis", "wav", "pcm"] }
 
 sonora-core = { path = "crates/core" }
+sonora-store = { path = "crates/store" }
 sonora-engine = { path = "crates/engine" }
 
 [profile.release]

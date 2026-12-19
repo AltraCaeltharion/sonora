@@ -1,0 +1,208 @@
+{
+  "preset": {
+    "name": "All Kinds",
+    "preamp_db": -3.5,
+    "output_gain_db": 1.25,
+    "bands": [
+      {
+        "freq": 60.0,
+        "gain_db": 2.5,
+        "q": 0.7,
+        "kind": "low_shelf",
+        "enabled": true,
+        "future_band": 42
+      },
+      {
+        "freq": 120.0,
+        "gain_db": -1.5,
+        "q": 1.4,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 400.0,
+        "gain_db": 0.0,
+        "q": 2.0,
+        "kind": "peaking",
+        "enabled": false
+      },
+      {
+        "freq": 1000.0,
+        "gain_db": 3.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 6000.0,
+        "gain_db": 1.5,
+        "q": 0.9,
+        "kind": "high_shelf",
+        "enabled": true
+      },
+      {
+        "freq": 80.0,
+        "gain_db": 0.0,
+        "q": 0.707,
+        "kind": "high_pass",
+        "enabled": true
+      }
+    ],
+    "limiter": {
+      "enabled": true,
+      "threshold_db": -2.0,
+      "release_ms": 80.0,
+      "future_limiter": "keep-me"
+    },
+    "extras": [
+      {
+        "id": 1,
+        "kind": "gain",
+        "enabled": true,
+        "gain_db": 0.0,
+        "ir": null,
+        "ir_norm": 1.0,
+        "threshold_db": 0.0,
+        "ratio": 1.0,
+        "attack_ms": 0.0,
+        "release_ms": 0.0,
+        "decay_s": 0.0,
+        "room_size": 0.0,
+        "mix": 0.0,
+        "future_extra": {
+          "nested": true
+        }
+      },
+      {
+        "id": 2,
+        "kind": "convolver",
+        "enabled": true,
+        "gain_db": -1.0,
+        "ir": "/tmp/ir.wav",
+        "ir_norm": 0.5,
+        "threshold_db": 0.0,
+        "ratio": 1.0,
+        "attack_ms": 0.0,
+        "release_ms": 0.0,
+        "decay_s": 0.0,
+        "room_size": 0.0,
+        "mix": 0.0
+      },
+      {
+        "id": 3,
+        "kind": "compressor",
+        "enabled": false,
+        "gain_db": 0.0,
+        "ir": null,
+        "ir_norm": 1.0,
+        "threshold_db": -18.0,
+        "ratio": 3.0,
+        "attack_ms": 10.0,
+        "release_ms": 120.0,
+        "decay_s": 0.0,
+        "room_size": 0.0,
+        "mix": 0.0
+      },
+      {
+        "id": 4,
+        "kind": "limiter",
+        "enabled": true,
+        "gain_db": 0.0,
+        "ir": null,
+        "ir_norm": 1.0,
+        "threshold_db": -1.0,
+        "ratio": 1.0,
+        "attack_ms": 2.0,
+        "release_ms": 50.0,
+        "decay_s": 0.0,
+        "room_size": 0.0,
+        "mix": 0.0
+      },
+      {
+        "id": 5,
+        "kind": "reverb",
+        "enabled": true,
+        "gain_db": 0.0,
+        "ir": null,
+        "ir_norm": 1.0,
+        "threshold_db": 0.0,
+        "ratio": 1.0,
+        "attack_ms": 0.0,
+        "release_ms": 0.0,
+        "decay_s": 1.8,
+        "room_size": 1.5,
+        "mix": 0.25
+      },
+      {
+        "id": 6,
+        "kind": "noise_gate",
+        "enabled": true,
+        "gain_db": 0.0,
+        "ir": null,
+        "ir_norm": 1.0,
+        "threshold_db": -45.0,
+        "ratio": 1.0,
+        "attack_ms": 10.0,
+        "release_ms": 180.0,
+        "decay_s": 0.0,
+        "room_size": 0.0,
+        "mix": 0.0
+      },
+      {
+        "id": 7,
+        "kind": "dc_block",
+        "enabled": true,
+        "gain_db": 0.0,
+        "ir": null,
+        "ir_norm": 1.0,
+        "threshold_db": 0.0,
+        "ratio": 1.0,
+        "attack_ms": 0.0,
+        "release_ms": 0.0,
+        "decay_s": 0.0,
+        "room_size": 0.0,
+        "mix": 0.0
+      }
+    ],
+    "future_preset": [
+      1,
+      2,
+      3
+    ]
+  },
+  "pads": [
+    {
+      "id": 1,
+      "name": "Applause",
+      "path": "/tmp/sonora-fixtures/applause.wav",
+      "volume": 0.8,
+      "duration_s": 2.5,
+      "slot": 0,
+      "hotkey": "Ctrl+Shift+1",
+      "future_pad": "pad-extension"
+    },
+    {
+      "id": 4,
+      "name": "Drum Roll",
+      "path": "/tmp/sonora-fixtures/drumroll.flac",
+      "volume": 0.6,
+      "duration_s": 4.0,
+      "slot": 3,
+      "hotkey": null
+    }
+  ],
+  "master": 0.8,
+  "mic_source": "alsa_input.pci-0000_00_1f.3.analog-stereo",
+  "monitor": {
+    "mode": "loopback",
+    "device": "alsa_output.pci-0000_00_1f.3.analog-stereo",
+    "gain": 0.6,
+    "shape": "pink",
+    "frequency": 880.0,
+    "future_monitor": 7
+  },
+  "future_top": {
+    "mode": "future",
+    "enabled": true
+  }
+}

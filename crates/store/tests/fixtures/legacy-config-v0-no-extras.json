@@ -1,0 +1,94 @@
+{
+  "preset": {
+    "name": "Default",
+    "preamp_db": 0.0,
+    "output_gain_db": 0.0,
+    "bands": [
+      {
+        "freq": 32.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 64.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 125.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 250.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 500.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 1000.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 2000.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 4000.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 8000.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      },
+      {
+        "freq": 16000.0,
+        "gain_db": 0.0,
+        "q": 1.0,
+        "kind": "peaking",
+        "enabled": true
+      }
+    ],
+    "limiter": {
+      "enabled": true,
+      "threshold_db": -1.0,
+      "release_ms": 120.0
+    }
+  },
+  "pads": [],
+  "master": 1.0,
+  "mic_source": null,
+  "monitor": {
+    "mode": "off",
+    "device": null,
+    "gain": 0.5,
+    "shape": "sine",
+    "frequency": 440.0
+  }
+}

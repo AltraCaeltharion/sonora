@@ -7,6 +7,14 @@
 
 use serde::{Deserialize, Serialize};
 
+pub mod domain;
+
+pub use domain::{
+    ChainEndpointSpec, ChainId, DomainError, Metadata, Mode, ModeConfig,
+    PRESET_DOCUMENT_SCHEMA_VERSION, PresetDocumentV1, PresetId, Route, RoutingEndpoint,
+    RoutingPlan, TapId, Workspace, WorkspaceId,
+};
+
 /// Node names of the two virtual devices Sonora exposes to PipeWire.
 pub const SINK_NODE: &str = "sonora.effects.input";
 pub const SOURCE_NODE: &str = "sonora.effects.output";
